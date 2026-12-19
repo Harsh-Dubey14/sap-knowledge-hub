@@ -1,6 +1,0 @@
-{
-  "name": "Katalis — SAP Knowledge & Training Hub",
-  "description": "Dynamic workspaces, training pages, master data document and video management, version control, and role-based access control for SAP implementation teams and clients.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

@@ -1,6 +1,10 @@
 node_modules/
 build/
 dist/
+/.uploads/
+*.sqlite
+*.sqlite-*
+setup-code
 coverage/
 .DS_Store
 *.log
